@@ -1,0 +1,87 @@
+body{
+    background-color:#F9DFDF;
+  
+}
+
+header{
+    color:#F26076;
+    background-color:#F4F0E4;
+    font-family: "DM Serif Display", serif;
+    font-weight: 400;
+    font-style: italic;
+    text-align: center;
+}
+ nav a{
+ color:#FF77B7;
+ text-decoration: none;
+ font-family: "DM Serif Display", serif;
+  font-weight: 600;
+  font-style: italic;
+
+}
+ nav a:hover{
+color: #255F38;
+transition:.8s;
+transform: scale(6);
+
+ }
+
+#rosa {
+    color: #1a1114;
+    font-family: "DM Serif Display", serif;
+    font-weight: 600;
+    font-style: normal;
+    line-height: 1.5;
+    background-color: #255F38;
+    width: fit-content;
+    border:5px solid #095230 ;
+    padding :50px;
+    display: flex;
+    gap: 30px;
+     margin:5px;
+
+}
+ #rosa img{
+    border-radius: 15px;
+ }
+
+#tulipa{
+    color: #658C58;
+    font-family: "DM Serif Display", serif;
+    font-weight: 600;
+    font-style: italic;
+    font-size: 17px;
+    line-height: 1.5;
+    background-color: #e67c8c;
+    width:fit-content;
+    border:5px dashed #7f145b;
+    padding:50px;
+    display: flex;
+    gap: 30px;
+     margin:5px;
+
+
+}
+ #tulipa img{
+    border-radius: 15px;
+ }
+
+#sunflower{
+    color: #E9B63B;
+    font-family: "DM Serif Display", serif;
+    font-weight: 600;
+    font-style: italic;
+    font-size: 17px;
+    line-height: 1.5;
+    background-color: #7B542F;
+    width: fit-content;
+    border: 5px dotted #372310;
+    padding:50px;
+    display: flex;
+    gap: 30px;
+     margin: 5px;
+  
+}
+ #sunflower img{
+    border-radius: 15px;
+ }
